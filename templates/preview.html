@@ -1,0 +1,65 @@
+<div id="kda-preview">
+  <div class="preview-controls"><span>Prévia do perfil</span><div><button type="button" data-theme-choice="dark" aria-pressed="true">Escuro</button><button type="button" data-theme-choice="light" aria-pressed="false">Claro</button></div></div>
+  <div class="github-mock" data-theme="dark" aria-label="Prévia do perfil de Gabriel no GitHub">
+    <header class="gh-top"><strong>GitHub</strong><span>gabrielhbueno</span><span class="preview-label">PRÉVIA</span></header>
+    <nav class="gh-nav" aria-label="Perfil"><a href="https://github.com/gabrielhbueno">Overview</a><a href="https://github.com/gabrielhbueno?tab=repositories">Repositories</a></nav>
+    <div class="gh-layout">
+      <aside class="gh-sidebar"><img class="avatar" src="{{AVATAR}}" alt="PFP proposta: capacete cromado de Gabriel"><div><h1>Gabriel H Bueno</h1><p>gabrielhbueno</p><a class="profile-link" href="https://github.com/gabrielhbueno" target="_blank" rel="noopener noreferrer">Ver perfil atual ↗</a></div></aside>
+      <main class="gh-readme"><div class="readme-path">gabrielhbueno / <strong>README.md</strong></div><article class="markdown-body">{{CONTENT}}</article></main>
+    </div>
+  </div>
+</div>
+<style>
+#kda-preview {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+#kda-preview * {box-sizing:border-box;}
+#kda-preview .preview-controls {display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;color:light-dark(#1f2328,#f0f6fc);font-size:14px;padding-right:90px;}
+#kda-preview .preview-controls>div {display:flex;gap:8px;}
+#kda-preview .preview-controls button {font:inherit;padding:8px 14px;border:1px solid light-dark(#d1d9e0,#3d444d);border-radius:6px;background:light-dark(#f6f8fa,#151b23);color:light-dark(#1f2328,#f0f6fc);cursor:pointer;}
+#kda-preview .preview-controls button[aria-pressed="true"] {background:light-dark(#1f2328,#f0f6fc);color:light-dark(#fff,#1f2328);}
+#kda-preview .github-mock {--gh-bg:#0d1117;--gh-top:#010409;--gh-text:#f0f6fc;--gh-muted:#9198a1;--gh-border:#3d444d;--gh-link:#4493f8;--gh-row:#151b23;background:var(--gh-bg);color:var(--gh-text);font-size:14px;line-height:1.5;overflow-wrap:anywhere;}
+#kda-preview .github-mock[data-theme="light"] {--gh-bg:#fff;--gh-top:#f6f8fa;--gh-text:#1f2328;--gh-muted:#59636e;--gh-border:#d1d9e0;--gh-link:#0969da;--gh-row:#f6f8fa;}
+#kda-preview .gh-top {display:flex;align-items:center;gap:14px;padding:20px 24px;background:var(--gh-top);font-weight:600;}
+#kda-preview .preview-label {margin-left:auto;font-size:11px;letter-spacing:2px;color:var(--gh-muted);}
+#kda-preview .gh-nav {display:flex;gap:24px;padding:0 24px;border-bottom:1px solid var(--gh-border);background:var(--gh-top);}
+#kda-preview .gh-nav a {display:block;text-decoration:none;color:var(--gh-text);padding:12px 0;}
+#kda-preview .gh-nav a:first-child {border-bottom:2px solid #f78166;font-weight:600;}
+#kda-preview .gh-layout {display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:28px 24px 36px;}
+#kda-preview .gh-sidebar {min-width:0;}
+#kda-preview .avatar {display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid var(--gh-border);margin-bottom:18px;}
+#kda-preview .gh-sidebar h1 {font-size:23px;line-height:1.25;font-weight:600;margin:0;}
+#kda-preview .gh-sidebar p {font-size:19px;font-weight:300;color:var(--gh-muted);margin:4px 0 20px;}
+#kda-preview .profile-link {display:block;text-align:center;text-decoration:none;padding:6px 12px;border:1px solid var(--gh-border);border-radius:6px;color:var(--gh-text);background:var(--gh-row);font-weight:500;font-size:13px;}
+#kda-preview .gh-readme {border:1px solid var(--gh-border);border-radius:6px;padding:20px 24px;min-width:0;}
+#kda-preview .readme-path {font:12px ui-monospace,SFMono-Regular,Consolas,monospace;margin-bottom:20px;color:var(--gh-muted);}
+#kda-preview .readme-path strong {color:var(--gh-text);font-weight:500;}
+#kda-preview .markdown-body {font-size:14px;line-height:1.6;}
+#kda-preview .markdown-body p {margin:0 0 16px;}
+#kda-preview .markdown-body strong {font-weight:600;}
+#kda-preview .markdown-body h3 {font-size:18px;font-weight:600;line-height:1.25;margin:24px 0 16px;}
+#kda-preview .markdown-body a {color:var(--gh-link);text-decoration:none;}
+#kda-preview .markdown-body a:hover {text-decoration:underline;}
+#kda-preview .markdown-body img {max-width:100%;vertical-align:middle;}
+#kda-preview .markdown-body p:first-child img {display:block;width:100%;height:auto;}
+#kda-preview .markdown-body p[align="center"] {text-align:center;}
+#kda-preview .markdown-body p[align="center"] img:not([width]) {margin:3px 0;height:28px;}
+#kda-preview .markdown-body table {width:100%;border-collapse:collapse;margin:0 0 16px;font-size:13px;}
+#kda-preview .markdown-body th,#kda-preview .markdown-body td {border:1px solid var(--gh-border);padding:9px 12px;text-align:left;}
+#kda-preview .markdown-body th {font-weight:600;}
+#kda-preview .markdown-body tr:nth-child(2n) {background:var(--gh-row);}
+#kda-preview .markdown-body sub {font-size:11px;color:var(--gh-muted);vertical-align:baseline;}
+#kda-preview .markdown-body p:last-child {margin-bottom:0;}
+@media(max-width:700px) {#kda-preview .gh-layout {grid-template-columns:minmax(0,1fr);padding:20px 16px;gap:20px;}#kda-preview .gh-sidebar {display:flex;align-items:center;gap:18px;}#kda-preview .avatar {width:76px;margin:0;}#kda-preview .gh-sidebar h1 {font-size:21px;}#kda-preview .gh-sidebar p {font-size:17px;margin:2px 0 8px;}#kda-preview .profile-link {display:inline-block;}#kda-preview .gh-readme {padding:16px;}#kda-preview .gh-top {padding:16px;}#kda-preview .gh-nav {padding:0 16px;}#kda-preview .markdown-body th,#kda-preview .markdown-body td {padding:7px;}#kda-preview .preview-controls {padding-right:0;}}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('kda-preview');
+  const surface = root.querySelector('.github-mock');
+  const buttons = root.querySelectorAll('[data-theme-choice]');
+  const applyTheme = (theme) => {
+    surface.dataset.theme = theme;
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === theme)));
+  };
+  buttons.forEach(button => button.addEventListener('click', () => applyTheme(button.dataset.themeChoice)));
+  applyTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
