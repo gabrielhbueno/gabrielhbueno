@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Monograma de Gabriel</title>
+  <defs><radialGradient id="bg" cx=".8" cy=".2" r="1"><stop stop-color="#39263e"/><stop offset="1" stop-color="#100e12"/></radialGradient></defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="228" fill="none" stroke="#b39bc4" stroke-opacity=".2"/>
+  <text x="122" y="341" fill="#eee8e4" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="370">g</text>
+  <circle cx="372" cy="330" r="12" fill="#b39bc4"/>
+</svg>

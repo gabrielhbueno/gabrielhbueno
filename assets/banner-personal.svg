@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Gabriel H Bueno</title>
+  <desc id="desc">Gabriel em tipografia clara sobre fundo ameixa, com linhas violetas.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#100e12"/><stop offset="1" stop-color="#211722"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#7a4e87" stop-opacity=".25"/><stop offset="1" stop-color="#7a4e87" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <ellipse cx="1030" cy="220" rx="430" ry="300" fill="url(#glow)"/>
+  <g fill="none" stroke="#b39bc4" stroke-width="1">
+    <path d="M785-90C1120 15 745 199 1030 302S1230 450 1390 210" opacity=".5"/>
+    <path d="M823-90C1158 15 783 199 1068 302S1268 450 1428 210" opacity=".22"/>
+  </g>
+  <text x="76" y="58" fill="#a69aa8" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">GABRIEL H BUENO</text>
+  <text x="69" y="207" fill="#eee8e4" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="150">gabriel.</text>
+  <path d="M78 246h32" stroke="#b39bc4" stroke-width="2"/>
+  <text x="132" y="252" fill="#c4b9c6" font-family="Arial,sans-serif" font-size="20">linux, código e coisas que funcionam.</text>
+  <text x="1124" y="304" text-anchor="end" fill="#a69aa8" font-family="monospace" font-size="12">@gabrielhbueno</text>
+</svg>
